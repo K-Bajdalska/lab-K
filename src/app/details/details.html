@@ -1,0 +1,51 @@
+<div class="person-details-container">
+    <a class="back-link" [routerLink]="'/list'">&laquo; Back to list</a>
+
+    @if (person) {
+        <div class="person">
+            <div class="person-header">
+                <span class="person-label">CONTACT DETAILS</span>
+                <h2>{{ person.firstName }} {{ person.lastName }}</h2>
+            </div>
+
+            <div class="person-content">
+                <div class="info-section">
+                    <h3>Personal information</h3>
+
+                    <div class="info-row">
+                        <span>ID</span>
+                        <strong>{{ personId }}</strong>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Age</span>
+                        <strong>{{ person.age ?? 'Not provided' }}</strong>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>Address</h3>
+
+                    <div class="info-row">
+                        <span>City</span>
+                        <strong>{{ person.address.city ?? 'Not provided' }}</strong>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Street</span>
+                        <strong>{{ person.address.street ?? 'Not provided' }}</strong>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Postcode</span>
+                        <strong>{{ person.address.postCode ?? 'Not provided' }}</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    } @else {
+        <div class="alert">
+            Person not found!
+        </div>
+    }
+</div>

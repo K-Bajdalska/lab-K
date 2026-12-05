@@ -1,0 +1,41 @@
+.app{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+.router-outlet {
+    flex: 1;
+    padding: 20px;
+}
+
+header {
+    background-color: #D3FAFF;
+    color: #3B3F3F;
+    padding: 20px;
+    text-align: center;
+}
+.add-person-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #3B3F3F;
+    color: #D3FAFF;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.add-person-link:hover {
+    background-color: black;
+    transform: translateY(-2px);
+}
+
+footer {
+    color: #D3FAFF;
+    background-color: #3B3F3F;
+    padding: 15px;
+    text-align: center;
+}
